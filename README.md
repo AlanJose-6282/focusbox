@@ -30,7 +30,7 @@ Use Android Studio's Build > Build APK(s), or run `./gradlew assembleDebug` (Win
 
 Get the latest version of ReelCounter for Android.
 
-### [⬇️ Download ReelCounter APK](https://github.com/AlanJose-6282/focusbox/releases/latest/download/app-debug.apk)
+### [⬇️ Download ReelCounter APK](https://github.com/AlanJose-6282/focusbox/releases/latest/download/app-release.apk)
 
 1. Download the APK.
 2. Open the downloaded file.
