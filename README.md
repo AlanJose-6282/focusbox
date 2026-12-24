@@ -26,3 +26,13 @@ All recorded data stays in the app's local database. The app does not use Instag
 ## Build
 
 Use Android Studio's Build > Build APK(s), or run `./gradlew assembleDebug` (Windows: `gradlew.bat assembleDebug`). The debug APK is written to `app/build/outputs/apk/debug/`.
+## 📥 Download ReelCounter
+
+Get the latest version of ReelCounter for Android.
+
+### [⬇️ Download ReelCounter APK](https://github.com/AlanJose-6282/focusbox/releases/latest/download/app-debug.apk)
+
+1. Download the APK.
+2. Open the downloaded file.
+3. Allow installation from your browser if prompted.
+4. Install and start using ReelCounter!
